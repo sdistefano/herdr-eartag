@@ -1,0 +1,4 @@
+# How the factory's tester runs this project's tests (tester.py), with this box's own Python and packages.
+[tests]
+run = ["python3 -m pytest -q -p no:cacheprovider",]
+reads = ["~/.local/bin", "~/.local/lib"]
